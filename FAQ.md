@@ -215,6 +215,7 @@ Nesses casos deverão ser considerados os seguintes valores
 |-----------|------------------|
 | Valor não disponível | ND |
 | Campo numérico obrigatório | 999999 |
+| dateobserved | 1900-01-01T00:00:00Z |
 | StartDate não disponível | 1900-01-01T00:00:00Z |
 | EndDate não disponível | 9999-01-01T00:00:00Z |
 
