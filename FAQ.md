@@ -207,7 +207,7 @@ Não é admissível atribuir valores inválidos, artificiais ou inconsistentes a
 - Confirmar se o modelo de dados está corretamente interpretado;
 - Em caso de dúvida, contactar a equipa responsável pelo modelo antes de submeter os dados.
 
-Podem ocorrer situações em que este aspeto não se deve a uma lacuna da origem de dados, mas sim a diferentes parâmetros recolhidos por sensores (e.g., pode haver sensores de qualidade doa ar que recolhem NO2 e outros não) ou propriedades que não estão disponíveis dependendo do ERP da entidade (e.g., um determinado ERP não fornece informação de um determinado empreiteiro responsável por uma intervenção no espaço público)
+Podem ocorrer situações em que este aspeto não se deve a uma lacuna da origem de dados, mas sim a diferentes parâmetros recolhidos por sensores (e.g., pode haver sensores de qualidade doa ar que recolhem NO2 e outros não) ou propriedades que não estão disponíveis dependendo do ERP da entidade (e.g., um determinado ERP não fornece informação de um determinado empreiteiro responsável por uma intervenção no espaço público), ou datas indisponíveis.
 
 Nesses casos deverão ser considerados os seguintes valores
 
@@ -215,6 +215,8 @@ Nesses casos deverão ser considerados os seguintes valores
 |-----------|------------------|
 | Valor não disponível | ND |
 | Campo numérico obrigatório | 999999 |
+| StartDate não disponível | 1900-01-01T00:00:00Z |
+| EndDate não disponível | 9999-01-01T00:00:00Z |
 
 **Exemplos de valores inválidos:**
 
