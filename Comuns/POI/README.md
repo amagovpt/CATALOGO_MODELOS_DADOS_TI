@@ -175,6 +175,7 @@ Para garantir a qualidade dos dados e a sua correta categorização no contexto 
 | Infraestrutura Técnica e Resíduos  | Gestão de resíduos          | Aterro sanitário|
 | Infraestrutura Técnica e Resíduos  | Gestão de resíduos          | Central de recolha de resíduos|
 | Espaço Público e Serviços          | Equipamento   | Instalações sanitárias públicas             |
+|                                    |               | Outro                                       |
 
 ## Notas
 
