@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/Alert/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Justica,-sistema-judiciario-e-seguranca-publica/Protecao-e-socorro/Alertas-e-avisos-da-protecao-civil/schema",
   "title": "Alert schema",
   "description": "Schema for alerts and warnings issued by civil protection services",
   "type": "object",

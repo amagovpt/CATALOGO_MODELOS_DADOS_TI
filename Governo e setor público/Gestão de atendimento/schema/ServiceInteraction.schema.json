@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.2.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/ServiceInteraction.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Governo-e-setor-publico/Gestao-de-atendimento/schema",
   "title": "CNMD - ServiceInteraction schema",
   "description": "Schema for an interaction in which a service is provided to a customer.",
   "type": "object",

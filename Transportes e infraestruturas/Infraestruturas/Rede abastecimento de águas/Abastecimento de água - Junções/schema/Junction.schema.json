@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/Junction.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Infraestruturas/Rede-abastecimento-de-aguas/Abastecimento-de-agua---Juncoes/schema",
   "title": "CNMD - Junction schema",
   "description": "A junction in a drinking water supply network, aligned with FIWARE Smart Data Models and INSPIRE.",
   "type": "object",

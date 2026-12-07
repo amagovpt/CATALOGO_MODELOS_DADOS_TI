@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/CellMobileData.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Mobilidade/Dispositivos-moveis/CellMobileData/schema",
   "title": "CNMD - CellMobileData schema",
   "description": "Mobile-device movement metrics reported for a geographic cell and time period.",
   "type": "object",

@@ -2,7 +2,7 @@
   "$schema"       : "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags"     : "CNMD",
-  "$id"           : "https://example.org/schemas/BuildingRegistration.schema.json",
+  "$id"           : "https://arte.gov.pt/CNMD/Governo-e-setor-publico/Urbanismo/BuildingRegistration/schema",
   "title"         : "CNMD - BuildingRegistration schema",
   "description"   : "Schema for the registration of a building.",
   "type"          : "object",

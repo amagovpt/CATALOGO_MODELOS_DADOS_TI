@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.4.0",
   "modelTags": "CNMD",
-  "$id": "https://territoriosinteligentes.gov.pt/dataModel.EnvironmentalManagementZone/EnvironmentalManagementZone/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Zonas-de-gestao-ambiental/schema",
   "title": "EnvironmentalManagementZone schema",
   "description": "An environmental management zone, including regulated activities, environmental domain and management responsibilities.",
   "type": "object",

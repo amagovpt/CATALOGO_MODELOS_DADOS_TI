@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.1",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Transportation/EVChargingStation/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Mobilidade/Mobilidade-eletrica/schema",
   "title": "Smart Data Models - Transportation / EV Charging Station",
   "description": "EV Charging Station",
   "type": "object",

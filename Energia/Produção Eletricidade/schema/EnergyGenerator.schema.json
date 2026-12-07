@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Energy/EnergyGenerator/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Energia/Producao-Eletricidade/EnergyGenerator/schema",
   "title": "EnergyGenerator schema",
   "description": "An energy generator, including its generation technology, installed capacity, grid connection and operational information.",
   "type": "object",

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://territoriosinteligentes.gov.pt/dataModel.IndustrialZone/IndustrialLot/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Governo-e-setor-publico/Catalogo-de-zonas-Industriais/IndustrialLot/schema",
   "title": "IndustrialLot schema",
   "description": "An industrial lot within an industrial zone, including its area, availability, activities, tenant and lifecycle information.",
   "type": "object",

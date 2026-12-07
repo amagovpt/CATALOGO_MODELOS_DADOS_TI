@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.1",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/RestrictionException/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Trafego/Condicionamentos-de-trafego/Area-de-Excecao-de-Restricao-de-Trafego/schema",
   "title": "Restriction Exception schema",
   "description": "A Restriction Exception represents a particular case that specialise restriction reported in a Restricted Traffic Areas; for instance it could describe particular permissions applied to specific kind vehicles",
   "type": "object",

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Energy/GasConsumption/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Energia/Consumo-Gas/schema",
   "title": "GasConsumption schema",
   "description": "Gas consumption measurements, including meter readings, operating conditions, energy content and gas quality.",
   "type": "object",

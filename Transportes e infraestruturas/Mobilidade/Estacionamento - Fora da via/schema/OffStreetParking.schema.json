@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.1",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Parking/OffStreetParking/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Mobilidade/Estacionamento---Fora-da-via/schema",
   "title": "CNMD - OffStreetParking schema",
   "description": "Schema for a parking site outside the public road.",
   "type": "object",

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.2.1",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.KeyPerformanceIndicator/keyPerformanceIndicator/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Comuns/Indicadores-de-Desempenho/schema",
   "title": "Key Performance Indicator",
   "description": "A Key Performance Indicator (KPI) is a type of performance measurement. KPIs evaluate the success of an organization or a particular activity in which it engages",
   "type": "object",

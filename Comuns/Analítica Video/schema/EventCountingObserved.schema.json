@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/EventCountingObserved/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Comuns/Analitica-Video/schema",
   "title": "Event Counting Observed schema",
   "description": "Schema for events detected and counted during an observation period",
   "type": "object",

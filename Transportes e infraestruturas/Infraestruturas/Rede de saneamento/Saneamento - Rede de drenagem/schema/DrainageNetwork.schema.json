@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.4.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/DrainageNetwork.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Infraestruturas/Rede-de-saneamento/Saneamento---Rede-de-drenagem/schema",
   "title": "CNMD - DrainageNetwork schema",
   "description": "A drainage network for wastewater and sanitation infrastructure, aligned with FIWARE Smart Data Models and INSPIRE.",
   "type": "object",

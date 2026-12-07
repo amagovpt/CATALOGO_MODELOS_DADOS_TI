@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "modelTags": "",
-  "$id": "https://smart-data-models.github.io/dataModel.Environment/WaterObserved/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Agua/Dados-hidrometricos/schema",
   "$schemaVersion": "0.0.5",
   "title": "Water Observed schema",
   "description": " Water observation data model is intended to represent the parameters of flow, level and volume of water observed, as well as the swell information, over a fixed or variable area. This observation also includes the masses of floating objects on this area. The data collected is provided by Sensors, Cameras,Water stations positioned at specific or sensitive locations for rivers, streams, torrent, lakes, seas, etc.",

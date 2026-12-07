@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.0.1",
-  "modelTags": "",
-  "$id": "https://smart-data-models.github.io/dataModel.Streetlighting/Streetlight/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Energia/Caraterizacao-de-luminarias/StreetlightModel/schema",
   "title": " - Street Lighting / Streetlight model",
   "description": "A Street light model",
   "type": "object",

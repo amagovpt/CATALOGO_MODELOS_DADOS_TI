@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.1",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/TrafficFlowObserved/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Trafego/Contadores-de-viaturas/schema",
   "title": "Traffic Flow Observed schema",
   "description": "An observation of traffic flow conditions at a certain place and time.",
   "type": "object",

@@ -1,7 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
-  "$id": "https://smart-data-models.github.io/dataModel/ParksAndGardens/Garden/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Agua/Rega/Garden/schema",
   "title": "Smart Data Models - Parks and Gardens / Garden",
   "description": "A garden is a distinguishable planned space, usually outdoors, set aside for the display, cultivation, and enjoyment of plants and other forms of nature.",
   "type": "object",

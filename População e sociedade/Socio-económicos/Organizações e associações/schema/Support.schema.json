@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/Support/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Populacao-e-sociedade/Socio-economicos/Organizacoes-e-associacoes/Support/schema",
   "title": "Support schema",
   "description": "Schema for support provided to an organization",
   "type": "object",

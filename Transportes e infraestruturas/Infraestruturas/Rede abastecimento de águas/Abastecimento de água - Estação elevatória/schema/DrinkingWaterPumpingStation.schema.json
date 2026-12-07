@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/DrinkingWaterPumpingStation.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Infraestruturas/Rede-abastecimento-de-aguas/Abastecimento-de-agua---Estacao-elevatoria/schema",
   "title": "CNMD - DrinkingWaterPumpingStation schema",
   "description": "A drinking water pumping station belonging to a water distribution network, aligned with FIWARE Smart Data Models and INSPIRE.",
   "type": "object",

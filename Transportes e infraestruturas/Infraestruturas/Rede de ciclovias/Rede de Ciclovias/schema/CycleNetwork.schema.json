@@ -2,7 +2,7 @@
   "$schema"       : "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.2",
   "modelTags"     : "CNMD",
-  "$id"           : "https://example.org/schemas/CycleNetwork.schema.json",
+  "$id"           : "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Infraestruturas/Rede-de-ciclovias/Rede-de-Ciclovias/schema",
   "title"         : "CNMD - CycleNetwork schema",
   "description"   : "A network of cycle lanes, aligned with FIWARE Smart Data Models and INSPIRE.",
   "type"          : "object",

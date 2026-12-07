@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.4.0",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Parking/ParkingSpot/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Mobilidade/Estacionamento---Lugar/schema",
   "title": "CNMD - ParkingSpot schema",
   "description": "Schema for a delimited area where one vehicle can be parked.",
   "type": "object",

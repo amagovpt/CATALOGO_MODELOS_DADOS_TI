@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.0.2",
-  "modelTags": "",
-  "$id": "https://smart-data-models.github.io/dataModel.WasteManagement/WasteObserved/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Residuos/Recolha-de-residuos/schema",
   "title": "Smart Data Models - WasteObserved.",
   "description": "This entity models a single collection of Waste.",
   "type": "object",

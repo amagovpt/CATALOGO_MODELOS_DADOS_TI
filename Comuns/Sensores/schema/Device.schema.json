@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
-  "modelTags": "",
-  "$id": "https://smart-data-models.github.io/dataModel.Device/Device/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Comuns/Sensores/Device/schema",
   "title": " Smart Data Models - Device schema",
   "description": "An apparatus (hardware + software + firmware) intended to accomplish a particular task (sensing the environment, actuating, etc.).",
   "type": "object",

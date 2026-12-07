@@ -1,7 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.0.1",
-  "$id": "https://example.org/schemas/MetadataDataset/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Comuns/Metadata/Metadata.Dataset.inspire/schema",
   "title": "ARTE JSON-LD DCAT Dataset metadata schema",
   "description": "Schema for a JSON-LD DCAT Dataset metadata document",
   "type": "object",

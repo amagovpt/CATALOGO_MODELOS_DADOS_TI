@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.0.3",
-  "modelTags": "",
-  "$id": "https://smart-data-models.github.io/dataModel.Waterconsumption/WaterconsumptionObserved/schema.json",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Agua/Consumo-de-agua/schema",
   "title": "Smart Data models - Water Consumption Observed schema",
   "description": "The Smart Water Meter model captures water consumption, customer side leak alarms and associated flow rate originating from the smart water meters",
   "type": "object",

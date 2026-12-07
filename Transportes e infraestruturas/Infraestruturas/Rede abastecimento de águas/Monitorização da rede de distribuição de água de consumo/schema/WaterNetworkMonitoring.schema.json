@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.0.2",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/WaterNetworkMonitoring.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Infraestruturas/Rede-abastecimento-de-aguas/Monitorizacao-da-rede-de-distribuicao-de-agua-de-consumo/schema",
   "title": "WaterNetworkMonitoring schema",
   "description": "Monitoring of drinking water, wastewater and stormwater supply networks.",
   "type": "object",

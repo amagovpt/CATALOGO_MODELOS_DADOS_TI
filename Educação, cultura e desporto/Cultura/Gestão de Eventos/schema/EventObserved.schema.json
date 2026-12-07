@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/EventObserved/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Educacao,-cultura-e-desporto/Cultura/Gestao-de-Eventos/schema",
   "title": "Event Observed schema",
   "description": "Schema for observations made during an event",
   "type": "object",

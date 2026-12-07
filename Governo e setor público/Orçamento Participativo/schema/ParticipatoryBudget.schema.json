@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.2.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/ParticipatoryBudget.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Governo-e-setor-publico/Orcamento-Participativo/schema",
   "title": "CNMD - ParticipatoryBudget schema",
   "description": "Schema for a proposal submitted to a participatory budget.",
   "type": "object",

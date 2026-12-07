@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.1",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/RiverBasin.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Agua/Caraterizacao-e-enchimento-de-barragens-e-albufeiras/RiverBasin/schema",
   "title": "CNMD - RiverBasin schema",
   "description": "Characterisation of a river basin, aligned with FIWARE Smart Data Models and INSPIRE.",
   "type": "object",

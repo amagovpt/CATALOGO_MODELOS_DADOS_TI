@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://territoriosinteligentes.gov.pt/dataModel.PublicEquipment/PublicEquipment/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Governo-e-setor-publico/Catalogo-de-equipamento/schema",
   "title": "PublicEquipment schema",
   "description": "A public or municipal facility, including its classification, condition, accessibility, ownership and service information.",
   "type": "object",

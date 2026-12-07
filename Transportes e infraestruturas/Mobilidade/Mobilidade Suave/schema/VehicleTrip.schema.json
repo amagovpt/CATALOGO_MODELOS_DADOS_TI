@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://example.org/schemas/VehicleTrip.schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Transportes-e-infraestruturas/Mobilidade/Mobilidade-Suave/VehicleTrip/schema",
   "title": "CNMD - VehicleTrip schema",
   "description": "Schema for a journey made using a soft-mobility vehicle.",
   "type": "object",

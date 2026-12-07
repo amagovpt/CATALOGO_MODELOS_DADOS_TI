@@ -1,8 +1,8 @@
 {
   "$schema"       : "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.3.5",
-  "modelTags"     : "IUDX",
-  "$id"           : "https://smart-data-models.github.io/dataModel.Weather/WeatherObserved/schema.json",
+  "modelTags"     : "CNMD",
+  "$id"           : "https://arte.gov.pt/CNMD/Ambiente/Meteorologia/Observacoes-metereologicas/schema",
   "title"         : "Weather Observed schema - Smart Data Models",
   "description": "An observation of weather conditions at a certain place and time. This data model has been developed in cooperation with mobile operators and the GSMA.",
   "type": "object",

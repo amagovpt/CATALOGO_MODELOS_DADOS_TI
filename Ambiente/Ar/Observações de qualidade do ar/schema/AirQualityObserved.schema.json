@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.4",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Environment/AirQualityObserved/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Ar/Observacoes-de-qualidade-do-ar/schema",
   "title": "Smart Data Models - Air quality observed schema",
   "description": "An observation of air quality conditions at a certain place and time.",
   "type": "object",

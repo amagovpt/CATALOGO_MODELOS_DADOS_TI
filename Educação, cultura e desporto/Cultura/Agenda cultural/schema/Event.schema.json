@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$schemaVersion": "0.1.0",
   "modelTags": "CNMD",
-  "$id": "https://smart-data-models.github.io/dataModel.Event/Event/schema.json",
+  "$id": "https://arte.gov.pt/CNMD/Educacao,-cultura-e-desporto/Cultura/Agenda-cultural/schema",
   "title": "Smart Data models - Event schema",
   "description": "This model represents a cultural event, such as an exhibition, concert or festival, including its schedule, location, pricing and access conditions",
   "type": "object",
