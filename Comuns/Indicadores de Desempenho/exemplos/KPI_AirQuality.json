@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "https://smartdatamodels.org/context.jsonld",
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.9.jsonld",
+    {"coordinateSystem": "https://www.opengis.net/def/glossary/term/CoordinateReferenceSystem"}
+  ],
+  "id": "urn:arte:KeyPerformanceIndicator:QSintra_Sensor1:pm25:2026-11",
+  "type": "KeyPerformanceIndicator",
+  "name": {"type": "Property", "value": "PM2.5 em novembro de 2026 — QSintra_Sensor1"},
+  "description": {
+    "type": "Property",
+    "value": "Média aritmética das medianas diárias da concentração de PM₂.₅ na estação QSintra_Sensor1, em Sintra. O cálculo abrange os 30 dias de novembro de 2026."
+  },
+  "dataProvider": {"type": "Property", "value": "World Air Quality Index (WAQI) / rede Gaia"},
+  "source": {
+    "type": "Property",
+    "value": "https://aqicn.org/station/portugal-s.-martinho-e-s.-pedro-de-penaferrim-s.-miguel-s.-maria-qsintra_sensor1/"
+  },
+  "seeAlso": {"type": "Property", "value": "https://airnet.waqi.info/airnet/sse/historic/daily/569287?specie=pm25"},
+  "location": {
+    "type"            : "GeoProperty",
+    "value"           : { "type": "Point", "coordinates": [-9.381724274802849, 38.793681763619844] },
+    "coordinateSystem": {"type": "Property", "value": "EPSG:4326"}
+  },
+  "address": {
+    "type": "Property",
+    "value": {
+      "streetAddress"   : "Calçada de São Pedro",
+      "addressLocality" : "Sintra",
+      "addressRegion"   : "Grande Lisboa",
+      "addressSubRegion": "Grande Lisboa",
+      "district"        : "Lisboa",
+      "addressCountry"  : "Portugal"
+    }
+  },
+  "process" : { "type": "Property", "value": "Monitorização da concentração de PM2.5 no ar ambiente" },
+  "category": { "type": "Property", "value": ["quantitative", "output"]                              },
+  "aggregatedData": {
+    "type": "Property",
+    "value": [
+      { "entityType": "AirQualityObserved", "attrs": ["pm25"] }
+    ]
+  },
+  "calculationFrequency": { "type": "Property", "value": "monthly"                                  },
+  "calculationMethod"   : { "type": "Property", "value": "automatic"                                },
+  "calculationPeriod"   : { "type": "Property", "value": {"from": "2026-11-01", "to": "2026-11-30"} },
+  "calculationFormula": {
+    "type": "Property",
+    "value": "Soma das medianas diárias de PM2.5 dividida pelo número de dias com dados (30). Cada dia tem o mesmo peso."
+  },
+  "kpiValue": {"type": "Property", "value": 2.515, "unitCode": "GQ"}
+}
