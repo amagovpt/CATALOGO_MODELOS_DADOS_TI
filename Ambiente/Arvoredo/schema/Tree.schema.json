@@ -1,0 +1,342 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$schemaVersion": "0.1.0",
+  "modelTags": "CNMD",
+  "$id": "https://arte.gov.pt/CNMD/Ambiente/Arvoredo/schema",
+  "title": "CNMD Ambiente / Tree",
+  "description": "A tree specimen and its botanical, inspection, and protection records.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://smart-data-models.github.io/data-models/common-schema.json#/definitions/GSMA-Commons"
+    },
+    {
+      "$ref": "https://smart-data-models.github.io/data-models/common-schema.json#/definitions/Location-Commons"
+    },
+    {
+      "properties": {
+        "address": {
+          "properties": {
+            "addressLocality": {
+              "minLength": 1,
+              "description": "The locality, which must correspond to the municipality"
+            },
+            "addressRegion": {
+              "enum": [
+                "Norte",
+                "Centro",
+                "Oeste e Vale do Tejo",
+                "Grande Lisboa",
+                "Península de Setúbal",
+                "Alentejo",
+                "Algarve",
+                "Região Autónoma dos Açores",
+                "Região Autónoma da Madeira"
+              ],
+              "description": "The NUTS 2 region in which the locality is located"
+            },
+            "addressSubRegion": {
+              "type": "string",
+              "enum": [
+                "Alto Minho",
+                "Cávado",
+                "Ave",
+                "Área Metropolitana do Porto",
+                "Alto Tâmega e Barroso",
+                "Tâmega e Sousa",
+                "Douro",
+                "Terras de Trás-os-Montes",
+                "Região de Aveiro",
+                "Região de Coimbra",
+                "Região de Leiria",
+                "Viseu Dão Lafões",
+                "Beira Baixa",
+                "Beiras e Serra da Estrela",
+                "Oeste",
+                "Médio Tejo",
+                "Lezíria do Tejo",
+                "Grande Lisboa",
+                "Península de Setúbal",
+                "Alentejo Litoral",
+                "Baixo Alentejo",
+                "Alto Alentejo",
+                "Alentejo Central",
+                "Algarve",
+                "Região Autónoma dos Açores",
+                "Região Autónoma da Madeira"
+              ],
+              "description": "Property. NUTS 3 sub region in which the locality is located."
+            },
+            "district": {
+              "enum": [
+                "Açores",
+                "Aveiro",
+                "Beja",
+                "Braga",
+                "Bragança",
+                "Castelo Branco",
+                "Coimbra",
+                "Évora",
+                "Faro",
+                "Guarda",
+                "Madeira",
+                "Leiria",
+                "Lisboa",
+                "Portalegre",
+                "Porto",
+                "Santarém",
+                "Setúbal",
+                "Viana do Castelo",
+                "Vila Real",
+                "Viseu"
+              ],
+              "description": "The administrative district in which the locality is located"
+            }
+          },
+          "required": [
+            "addressLocality",
+            "addressRegion",
+            "district"
+          ]
+        },
+        "type": {
+          "const": "Tree",
+          "description": "NGSI-LD entity type."
+        },
+        "commonName": {
+          "type": "string",
+          "description": "Common name of the tree species."
+        },
+        "scientificName": {
+          "type": "string",
+          "description": "Scientific name of the tree specimen."
+        },
+        "species": {
+          "type": "string",
+          "description": "Binomial name of the tree species."
+        },
+        "genus": {
+          "type": "string",
+          "description": "Botanical genus of the tree."
+        },
+        "family": {
+          "type": "string",
+          "description": "Botanical family of the tree."
+        },
+        "height": {
+          "type": "number",
+          "description": "Height from ground level to the top of the crown, usually in metres."
+        },
+        "trunkDiameter": {
+          "type": "number",
+          "description": "Trunk diameter at breast height, usually in centimetres."
+        },
+        "trunkCircumference": {
+          "type": "number",
+          "description": "Trunk circumference at breast height, usually in metres."
+        },
+        "trunkBaseCircumference": {
+          "type": "number",
+          "description": "Trunk circumference at the base, usually in metres."
+        },
+        "crownDiameter": {
+          "type": "number",
+          "description": "Mean diameter of the crown's horizontal projection, usually in metres."
+        },
+        "crownShape": {
+          "type": "string",
+          "description": "Predominant crown shape.",
+          "enum": [
+            "columnar",
+            "conical",
+            "spherical",
+            "oval",
+            "pyramidal",
+            "umbrella",
+            "weeping",
+            "spreading",
+            "irregular",
+            "other"
+          ]
+        },
+        "datePlanted": {
+          "type": "string",
+          "description": "Date the tree was planted.",
+          "format": "date"
+        },
+        "healthStatus": {
+          "type": "string",
+          "description": "Phytosanitary condition of the tree.",
+          "enum": [
+            "healthy",
+            "weakened",
+            "diseased",
+            "dead",
+            "unknown"
+          ]
+        },
+        "riskLevel": {
+          "type": "string",
+          "description": "Risk associated with breakage or failure of all or part of the tree.",
+          "enum": [
+            "low",
+            "moderate",
+            "high",
+            "veryHigh",
+            "unknown"
+          ]
+        },
+        "conservationStatus": {
+          "type": "string",
+          "description": "Overall physical, structural, and physiological condition.",
+          "enum": [
+            "good",
+            "fair",
+            "poor",
+            "critical",
+            "unknown"
+          ]
+        },
+        "protected": {
+          "type": "boolean",
+          "description": "Whether the tree is subject to legal or regulatory protection."
+        },
+        "classificationStatus": {
+          "type": "string",
+          "description": "Classification status of the tree or its tree group.",
+          "enum": [
+            "publicInterest",
+            "municipalInterest",
+            "notClassified",
+            "pendingClassification",
+            "declassified",
+            "unknown"
+          ]
+        },
+        "classificationCategory": {
+          "type": "string",
+          "description": "Category of the effective classification or a documented historical or proposed classification.",
+          "enum": [
+            "isolatedSpecimen",
+            "treeGroup"
+          ]
+        },
+        "protectionIdentifier": {
+          "type": "string",
+          "description": "Identifier of the specimen or tree group in the official register."
+        },
+        "protectionRadius": {
+          "type": "number",
+          "description": "Radius of the protection zone in metres."
+        },
+        "protectionReason": {
+          "type": "string",
+          "description": "Reasons for classifying the specimen or tree group."
+        },
+        "dateProtected": {
+          "type": "string",
+          "description": "Date of initial classification or protection.",
+          "format": "date"
+        },
+        "dateProtectionRevised": {
+          "type": "string",
+          "description": "Date of the latest revision to the classification or protection conditions.",
+          "format": "date"
+        },
+        "legalReference": {
+          "type": "array",
+          "description": "References to the legal or regulatory instruments establishing classification or protection."
+        },
+        "dateLastInspection": {
+          "type": "string",
+          "description": "Date of the latest technical inspection.",
+          "format": "date"
+        },
+        "assessmentMethod": {
+          "type": "string",
+          "description": "Method used for the technical assessment."
+        },
+        "assessmentSource": {
+          "type": "string",
+          "description": "Document identifier or URL for the technical assessment."
+        },
+        "structuralSupport": {
+          "type": "boolean",
+          "description": "Whether the tree has artificial structural support."
+        },
+        "protectionFence": {
+          "type": "boolean",
+          "description": "Whether the tree has a fence or other physical barrier."
+        },
+        "refGarden": {
+          "$ref": "https://smart-data-models.github.io/data-models/common-schema.json#/definitions/EntityIdentifierType",
+          "description": "Relationship to the Garden containing the tree."
+        },
+        "refProtectionAuthority": {
+          "$ref": "https://smart-data-models.github.io/data-models/common-schema.json#/definitions/EntityIdentifierType",
+          "description": "Relationship to the authority responsible for classification or protection."
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "protected"
+        ],
+        "properties": {
+          "protected": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "protectionIdentifier",
+          "protectionReason",
+          "dateProtected"
+        ]
+      }
+    }
+  ],
+  "required": [
+    "id",
+    "type",
+    "name",
+    "location",
+    "address",
+    "scientificName",
+    "commonName"
+  ],
+  "if": {
+    "required": [
+      "classificationStatus"
+    ],
+    "properties": {
+      "classificationStatus": {
+        "enum": [
+          "publicInterest",
+          "municipalInterest"
+        ]
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "classificationCategory",
+      "protectionReason",
+      "species",
+      "dateProtected",
+      "height",
+      "trunkDiameter",
+      "crownDiameter",
+      "datePlanted",
+      "healthStatus",
+      "dateLastInspection"
+    ],
+    "properties": {
+      "protected": {
+        "const": true
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+    "id": "urn:arte:Tree:AIP11066143I",
+    "type": "Tree",
+    "name": {"type": "Property", "value": "Cedro-do-buçaco do Príncipe Real"},
+    "description": {
+        "type": "Property",
+        "value": "Exemplar arbóreo monumental, com copa em forma de caramanchão, classificado como arvoredo de interesse público desde 1940."
+    },
+    "location": {
+        "type" : "GeoProperty",
+        "value": { "type": "Point", "coordinates": [-9.1484, 38.7162] }
+    },
+    "address": {
+        "type": "Property",
+        "value": {
+            "streetAddress"  : "Praça do Príncipe Real",
+            "addressLocality": "Lisboa",
+            "addressRegion"  : "Grande Lisboa",
+            "addressCountry" : "Portugal",
+            "district"       : "Lisboa"
+        }
+    },
+    "commonName"            : {"type": "Property", "value": "Cedro-do-buçaco"                             },
+    "alternateName"         : {"type": "Property", "value": "Cipreste-do-Buçaco"                          },
+    "scientificName"        : {"type": "Property", "value": "Cupressus lusitanica Mill"                   },
+    "species"               : {"type": "Property", "value": "Cupressus lusitanica"                        },
+    "genus"                 : {"type": "Property", "value": "Cupressus"                                   },
+    "family"                : {"type": "Property", "value": "Cupressaceae"                                },
+    "height"                : {"type": "Property", "value": 7,                           "unitCode": "MTR"},
+    "trunkDiameter"         : {"type": "Property", "value": 124.14,                      "unitCode": "CMT"},
+    "trunkCircumference"    : {"type": "Property", "value": 3.9,                         "unitCode": "MTR"},
+    "trunkBaseCircumference": {"type": "Property", "value": 4,                           "unitCode": "MTR"},
+    "crownDiameter"         : {"type": "Property", "value": 30,                          "unitCode": "MTR"},
+    "protected"             : {"type": "Property", "value": true                                          },
+    "classificationStatus"  : {"type": "Property", "value": "publicInterest"                              },
+    "classificationCategory": {"type": "Property", "value": "isolatedSpecimen"                            },
+    "protectionIdentifier"  : {"type": "Property", "value": "AIP11066143I"                                },
+    "protectionRadius"      : {"type": "Property", "value": 30,                          "unitCode": "MTR"},
+    "protectionReason": {
+        "type": "Property",
+        "value": "Porte monumental, configuração singular da copa em caramanchão e longevidade, com relevância paisagística e necessidade de conservação."
+    },
+    "legalReference"        : { "type": "Property", "value": ["Despacho (extrato) n.º 8496/2018, de 3 de setembro"] },
+    "dateProtected"         : { "type": "Property", "value": {"@type": "Date", "@value": "1940-02-12"} },
+    "datePlanted"           : { "type": "Property", "value": {"@type": "Date", "@value": "1870-01-01"} },
+    "dateLastInspection"    : { "type": "Property", "value": {"@type": "Date", "@value": "2024-06-20"} },
+    "refGarden"             : {"type": "Relationship", "object": "urn:arte:Garden:Lisboa:JardimPrincipeReal"},
+    "owner"                 : { "type": "Relationship", "object": ["urn:arte:Organization:MunicipioLisboa"] },
+    "refProtectionAuthority": {"type": "Relationship", "object": "urn:arte:Organization:ICNF"},
+    "source": {
+        "type": "Property",
+        "value": "https://florestas.pt/descobrir/cedro-do-bucaco-do-principe-real-a-primeira-arvore-classificada-em-lisboa/"
+    },
+    "dataProvider": {"type": "Property", "value": "Florestas.pt"},
+    "seeAlso": {
+        "type": "Property",
+        "value": [
+            "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8496-2018-116273731",
+            "https://dap.wwff.pt/referencia/AP-276"
+        ]
+    },
+    "healthStatus"      : {"type": "Property", "value": "weakened"},
+    "conservationStatus": {"type": "Property", "value": "fair"    },
+    "@context": [
+        "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+        "https://smart-data-models.github.io/data-models/context.jsonld"
+    ]
+}
