@@ -38,7 +38,7 @@
   "procedureType": {"type": "Property", "value": "pedido_de_informação_prévia"},
   "urbanOperationType": {
     "type" : "Property",
-    "value": "conservação"
+    "value": "loteamento"
   },
   "licenseNumber": {"type": "Property", "value": "50/2025"},
   "@context": ["https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld"]
