@@ -235,13 +235,14 @@
         "urbanOperationType": {
           "type": "string",
           "enum": [
-            "construção",
-            "reconstrução",
-            "ampliação",
-            "alteração_exterior",
-            "alteração_interior",
-            "conservação",
-            "construção_piscina"
+            "loteamento",
+            "obras_urbanização",
+            "obras_edificação",
+            "demolição",
+            "trabalhos_remodelação_terrenos",
+            "utilização",
+            "alteração_uso",
+            "outras_utilizações_solo"
           ],
           "description": "Property. Type of urban planning operation."
         }
