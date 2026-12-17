@@ -66,6 +66,7 @@ Os atributos obrigatórios são:
 - `calculationFrequency`
 - `calculationMethod`
 - `calculationPeriod`
+- `address`
 
 ## Notas
 
