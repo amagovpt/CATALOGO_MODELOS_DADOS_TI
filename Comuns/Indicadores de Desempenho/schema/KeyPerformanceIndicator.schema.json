@@ -286,6 +286,7 @@
     "calculationFrequency",
     "calculationMethod",
     "calculationPeriod",
+    "kpiValue",
     "dataProvider",
     "address"
   ],
