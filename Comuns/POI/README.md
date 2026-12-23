@@ -147,12 +147,50 @@ Para garantir a qualidade dos dados e a sua correta categorização no contexto 
 | Cultura, Lazer e Desporto          | Lazer         | Casino          |
 | Cultura, Lazer e Desporto          | Lazer         | Jardim          |
 | Cultura, Lazer e Desporto          | Lazer         | Parque infantil |
-| Cultura, Lazer e Desporto          | Desporto      | Campo de futebol|
-| Cultura, Lazer e Desporto          | Desporto      | Campo de golfe  |
-| Cultura, Lazer e Desporto          | Desporto      | Piscina         |
-| Cultura, Lazer e Desporto          | Desporto      | Parque desportos radicais     |
-| Cultura, Lazer e Desporto          | Desporto      | Estádio         |
-| Cultura, Lazer e Desporto          | Desporto      | Equipamento de desporto ao ar livre  |
+| Cultura, Lazer e Desporto          | Desporto      | Recintos, pátios, minicampos, minigolfe e espaços elementares destinados a iniciação aos jogos desportivos, aos jogos tradicionais e aos exercícios físicos|
+| Cultura, Lazer e Desporto          | Desporto      | Espaços e percursos permanentes, organizados e concebidos para evolução ao ar livre corridas ou exercícios de manutenção, incluindo o uso de patins ou bicicletas de recreio  |
+| Cultura, Lazer e Desporto          | Desporto      | Salas e recintos cobertos com área de prática de dimensões livres, para actividades de manutenção, lazer, jogos recreativos, jogos de mesa e jogos desportivos não  codificados         |
+| Cultura, Lazer e Desporto          | Desporto      | Piscina ao ar livre    |
+| Cultura, Lazer e Desporto          | Desporto      | Tanque infantil ou chapinheiro        |
+| Cultura, Lazer e Desporto          | Desporto      | Piscina coberta  |
+| Cultura, Lazer e Desporto          | Desporto      | Grandes campos de jogos - Futebol, raguebi, hóquei em campo  |
+| Cultura, Lazer e Desporto          | Desporto      | Pistas de atletismo em anel fechado, ao ar livre e com traçado regular |
+| Cultura, Lazer e Desporto          | Desporto      | Pavilhão desportivo  |
+| Cultura, Lazer e Desporto          | Desporto      | Sala de desporto polivalente  |
+| Cultura, Lazer e Desporto          | Desporto      | Campos polidesportivos  |
+| Cultura, Lazer e Desporto          | Desporto      | Campo de ténis  |
+| Cultura, Lazer e Desporto          | Desporto      | Ringue de patinagem  |
+| Cultura, Lazer e Desporto          | Desporto      | Pista de patinagem  |
+| Cultura, Lazer e Desporto          | Desporto      | Piscina de aprendizagem, piscina desportiva e piscina polivalente  |
+| Cultura, Lazer e Desporto          | Desporto      | Sala de desporto  |
+| Cultura, Lazer e Desporto          | Desporto      | Salas apetrechadas exclusivamente para desportos de combate |
+| Cultura, Lazer e Desporto          | Desporto      | Piscina olímpica, tanque de saltos e tanques especiais para atividades subaquáticas  |
+| Cultura, Lazer e Desporto          | Desporto      | Pistas de ciclismo em anel fechado e traçado regulamentar  |
+| Cultura, Lazer e Desporto          | Desporto      | Fosso olímpico de instalação de tiro com armas de caça  |
+| Cultura, Lazer e Desporto          | Desporto      | Fosso universal de instalação de tiro com armas de caça |
+| Cultura, Lazer e Desporto          | Desporto      | Instalações de tiro com bala |
+| Cultura, Lazer e Desporto          | Desporto      | Instalações de tiro com arco |
+| Cultura, Lazer e Desporto          | Desporto      | Pistas e infra-estruturas para desportos motorizados em terra |
+| Cultura, Lazer e Desporto          | Desporto      | Instalações para a prática de desportos equestres |
+| Cultura, Lazer e Desporto          | Desporto      | Pistas e infra-estruturas para desportos motorizados em terra |
+| Cultura, Lazer e Desporto | Desporto | Instalações para a prática de desportos equestres |
+| Cultura, Lazer e Desporto | Desporto | Pista de remo, canoagem e outras atividades náuticas |
+| Cultura, Lazer e Desporto | Desporto | Campos de golfe |
+| Cultura, Lazer e Desporto | Desporto | Pistas de corta-mato |
+| Cultura, Lazer e Desporto | Desporto | Centros de alto rendimento |
+| Cultura, Lazer e Desporto | Desporto | Centros de estágio desportivo |
+| Cultura, Lazer e Desporto | Desporto | Estádios de futebol |
+| Cultura, Lazer e Desporto | Desporto | Pavilhões multiusos desportivos |
+| Cultura, Lazer e Desporto | Desporto | Estádios aquáticos e complexos de piscinas olímpicas |
+| Cultura, Lazer e Desporto | Desporto | Hipódromos |
+| Cultura, Lazer e Desporto | Desporto | Velódromos |
+| Cultura, Lazer e Desporto | Desporto | Autódromo |
+| Cultura, Lazer e Desporto | Desporto | Motódromo |
+| Cultura, Lazer e Desporto | Desporto | Kartódromo |
+| Cultura, Lazer e Desporto | Desporto | Crossódromo |
+| Cultura, Lazer e Desporto | Desporto | Estádios náuticos |
+| Cultura, Lazer e Desporto | Desporto | Outras instalações desportivas especiais |
+| Cultura, Lazer e Desporto | Desporto | Plataforma de saltos |
 | Turismo e Alojamento | Alojamento    | Hotel           |
 | Turismo e Alojamento | Alojamento    | Pousada/Hostel  |
 | Turismo e Alojamento | Alojamento    | Alojamento local|
