@@ -147,7 +147,7 @@ Para garantir a qualidade dos dados e a sua correta categorização no contexto 
 | Cultura, Lazer e Desporto          | Lazer         | Casino          |
 | Cultura, Lazer e Desporto          | Lazer         | Jardim          |
 | Cultura, Lazer e Desporto          | Lazer         | Parque infantil |
-| Cultura, Lazer e Desporto          | Desporto      | spaços de iniciação desportiva e jogos recreativos|
+| Cultura, Lazer e Desporto          | Desporto      | Espaços de iniciação desportiva e jogos recreativos|
 | Cultura, Lazer e Desporto          | Desporto      | Espaços e percursos ao ar livre para atividade física |
 | Cultura, Lazer e Desporto          | Desporto      | Salas e recintos cobertos para atividades físicas e recreativas         |
 | Cultura, Lazer e Desporto          | Desporto      | Piscina ao ar livre    |
