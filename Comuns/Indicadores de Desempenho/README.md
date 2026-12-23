@@ -69,7 +69,7 @@ Os atributos obrigatórios são:
 - `calculationPeriod`
 - `address`
 
-`refDataStructureDefinition` é obrigatório se `kpiValue` não for atómico, ou array de valores atómicos.
+O atributo `refDataStructureDefinition` é obrigatório se `kpiValue` não for atómico, ou array de valores atómicos.
 
 ## Notas
 
