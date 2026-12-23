@@ -43,6 +43,7 @@ Na tabela abaixo são apresentadas as propriedades presentes no modelo de dados:
 | source     | String          | Origem dos dados | Modelo: [https://schema.org/Text](https://schema.org/Text) |
 | refDevice                | URI             | Referência ao dispositivo que realizou a medição | Modelo: [Device](https://github.com/smart-data-models/dataModel.Device/blob/master/Device/doc/spec.md) |
 | waterConsumption              | Decimal         | Quantidade de água consumida     | Unidade: litros, metros cúbicos (MTR), etc. Modelo: [https://schema.org/Number](https://schema.org/Number) |
+| waterSupply                   | Decimal         | Quantidade de água fornecida     | Unidade: litros, metros cúbicos (MTR), etc. Modelo: [https://schema.org/Number](https://schema.org/Number) |
 | waterType              | String         | O tipo de água por temperatura da água.     | Enumerado: <br>- cold, <br>- hot. Modelo: [https://schema.org/Text](https://schema.org/Text) |
 
 ## Propriedades obrigatórias
