@@ -63,7 +63,7 @@ Nas anotações é possível encontrar um exemplo deste modelo, e de outros rela
 | visibility          | String     | Categorias de visibilidade   | Modelo: [https://schema.org/Text](https://schema.org/Text)  |
 | weatherType          | String     | Texto descritivo do tempo   | Modelo: [https://schema.org/Text](https://schema.org/Text)  |
 | windDirection        | Number     | Direção do vento | Normalmente expressa em graus (DD). Definido de acordo com [world Meteorological organization](https://library.wmo.int/records/item/58104-the-2022-gcos-implementation-plan-gcos-244).  Modelo: [https://schema.org/Number](https://schema.org/Number). Este valor só é considerado quando `windSpeed`é considerado válido. Em casos impossíveis de o definir usar o valor 0.              |
-| windSpeed            | Number     | Velocidade do vento | Normalmente expressa em metros por segundo (MTS).  Modelo: [https://schema.org/Number](https://schema.org/Number)            |
+| windSpeed            | Number     | Velocidade do vento | Normalmente expressa em metros por segundo (MTS).  Modelo: [https://schema.org/Number](https://schema.org/Number) No caso de a estação meteorológica não medir a intensidade do vento, deverá ser utilizado o valor 999999. Nestas situações windDirection deve ser preenchido com o valor 0          |
 
 ## Propriedades obrigatórias
 
