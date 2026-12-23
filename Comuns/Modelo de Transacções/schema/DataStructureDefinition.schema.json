@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$schemaVersion": "0.1.0",
+  "modelTags": "CNMD",
+  "$id": "https://example.org/schemas/DataStructureDefinition/schema.json",
+  "title": "DataStructureDefinition",
+  "description": "Dimensions, measures and observation attributes of a multidimensional dataset.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://smart-data-models.github.io/data-models/common-schema.json#/definitions/GSMA-Commons"
+    }
+  ],
+  "required": ["id", "type", "name", "description", "version", "dimensions", "measures"],
+  "properties": {
+    "type": { "const": "DataStructureDefinition" },
+    "version": { "type": "string" },
+    "dimensions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/component",
+        "properties": {
+          "codeList": { "$ref": "#/$defs/codeList" },
+          "hierarchy": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["name", "datatype"],
+              "properties": {
+                "name": { "type": "string" },
+                "datatype": { "$ref": "#/$defs/datatype" },
+                "codeList": { "$ref": "#/$defs/codeList" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "measures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/component",
+        "properties": {
+          "unitCode": {
+            "description": "UN/CEFACT unit code. Monetary measures require an ISO 4217 alphabetic currency code.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 3
+          },
+          "aggregationMethod": { "enum": ["sum", "min", "max", "ratio", "nonAdditive"] },
+          "numerator": { "type": "string" },
+          "denominator": { "type": "string" }
+        },
+        "dependentSchemas": {
+          "numerator": {
+            "required": ["aggregationMethod", "denominator"],
+            "properties": { "aggregationMethod": { "const": "ratio" } }
+          }
+        },
+        "dependentRequired": { "denominator": ["numerator"] }
+      }
+    },
+    "observationAttributes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/component",
+        "properties": {
+          "required": { "type": "boolean", "default": false }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "component": {
+      "type": "object",
+      "required": ["name", "description", "datatype"],
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "datatype": { "$ref": "#/$defs/datatype" }
+      }
+    },
+    "codeList": { "type": "string", "format": "uri" },
+    "datatype": {
+      "enum": [
+        "any", "anyAtomicType", "anyURI", "base64Binary", "binary", "boolean",
+        "byte", "date", "datetime", "dateTime", "dateTimeStamp", "dayTimeDuration",
+        "decimal", "double", "duration", "float", "gDay", "gMonth", "gMonthDay",
+        "gYear", "gYearMonth", "hexBinary", "int", "integer", "language", "long",
+        "Name", "NCName", "negativeInteger", "NMTOKEN", "nonNegativeInteger",
+        "nonPositiveInteger", "normalizedString", "number", "positiveInteger",
+        "short", "string", "time", "token", "unsignedByte", "unsignedInt",
+        "unsignedLong", "unsignedShort", "yearMonthDuration"
+      ]
+    }
+  }
+}

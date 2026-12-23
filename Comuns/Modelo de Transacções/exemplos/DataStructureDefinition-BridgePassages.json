@@ -1,0 +1,47 @@
+{
+  "@context": [
+    "https://smartdatamodels.org/context.jsonld",
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.9.jsonld"
+  ],
+  "id": "urn:arte:DataStructureDefinition:BridgePassages:1",
+  "type": "DataStructureDefinition",
+  "name": {
+    "type": "Property",
+    "value": "Passagens numa ponte por modo e sentido"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Cada observação conta as passagens de um modo num sentido. A ponte e o período são indicados no KPI."
+  },
+  "version": {
+    "type": "Property",
+    "value": "1.0"
+  },
+  "dimensions": {
+    "type": "Property",
+    "value": [
+      {
+        "name": "mode",
+        "description": "Modo de travessia. bicycle indica uma bicicleta e pedestrian indica uma pessoa a pé.",
+        "datatype": "string"
+      },
+      {
+        "name": "direction",
+        "description": "Sentido da travessia. northbound indica de sul para norte e southbound de norte para sul.",
+        "datatype": "string"
+      }
+    ]
+  },
+  "measures": {
+    "type": "Property",
+    "value": [
+      {
+        "name": "passageCount",
+        "description": "Número de passagens. Uma ida e volta conta como duas passagens, uma em cada sentido.",
+        "datatype": "nonNegativeInteger",
+        "unitCode": "C62",
+        "aggregationMethod": "sum"
+      }
+    ]
+  }
+}

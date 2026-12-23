@@ -1,0 +1,160 @@
+{
+  "id": "urn:arte:DataStructureDefinition:TransactionalMovements:1",
+  "type": "DataStructureDefinition",
+  "name": {
+    "type": "Property",
+    "value": "Movimentos transacionais agregados por município e período"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Estrutura do ficheiro de origem de movimentos transacionais agregados, com seis medidas. As colunas temporais descrevem um ficheiro com múltiplos períodos; num ficheiro de um único KPI e período, a informação temporal pode ser mantida exclusivamente na entidade KeyPerformanceIndicator."
+  },
+  "version": {
+    "type": "Property",
+    "value": "1.0"
+  },
+  "dimensions": {
+    "type": "Property",
+    "value": [
+      {
+        "name": "municipality_code",
+        "description": "Código do município; conserva os zeros à esquerda.",
+        "datatype": "string"
+      },
+      {
+        "name": "level",
+        "description": "Nível de agregação geográfica. Os valores de níveis diferentes não devem ser somados entre si.",
+        "datatype": "string"
+      },
+      {
+        "name": "start_date",
+        "description": "Data de início do período de referência.",
+        "datatype": "date"
+      },
+      {
+        "name": "end_date",
+        "description": "Data de fim do período de referência.",
+        "datatype": "date"
+      },
+      {
+        "name": "granularity",
+        "description": "Granularidade temporal do período de referência. Os valores de granularidades diferentes não devem ser somados entre si.",
+        "datatype": "string"
+      }
+    ]
+  },
+  "measures": {
+    "type": "Property",
+    "value": [
+      {
+        "name": "purchases_value",
+        "description": "Valor total das compras.",
+        "datatype": "decimal",
+        "unitCode": "EUR",
+        "aggregationMethod": "sum"
+      },
+      {
+        "name": "purchase_operations",
+        "description": "Número de operações de compra.",
+        "datatype": "integer",
+        "unitCode": "C62",
+        "aggregationMethod": "sum"
+      },
+      {
+        "name": "atm_value",
+        "description": "Valor total dos levantamentos em caixas automáticas.",
+        "datatype": "decimal",
+        "unitCode": "EUR",
+        "aggregationMethod": "sum"
+      },
+      {
+        "name": "atm_operations",
+        "description": "Número de operações em caixas automáticas.",
+        "datatype": "integer",
+        "unitCode": "C62",
+        "aggregationMethod": "sum"
+      },
+      {
+        "name": "cards_with_operations",
+        "description": "Número de cartões com operações; assume-se a contagem de cartões distintos.",
+        "datatype": "integer",
+        "unitCode": "C62",
+        "aggregationMethod": "nonAdditive"
+      },
+      {
+        "name": "average_purchase_ticket",
+        "description": "Valor médio por operação de compra, calculado como purchases_value / purchase_operations; na agregação deve recalcular-se o rácio das somas.",
+        "datatype": "decimal",
+        "unitCode": "EUR",
+        "aggregationMethod": "ratio",
+        "numerator": "purchases_value",
+        "denominator": "purchase_operations"
+      }
+    ]
+  },
+  "observationAttributes": {
+    "type": "Property",
+    "value": [
+      {
+        "name": "id",
+        "description": "Identificador do registo no sistema de origem.",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "geom",
+        "description": "Geometria de origem em WKT; os valores fornecidos são MULTIPOINT ((0 0)) e não devem ser interpretados como localizações válidas dos municípios.",
+        "datatype": "string",
+        "required": false
+      },
+      {
+        "name": "municipality_name",
+        "description": "Designação do município.",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "code",
+        "description": "Código do período de referência.",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "label",
+        "description": "Designação do período de referência.",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "key",
+        "description": "Chave composta do registo no sistema de origem; não é única no ficheiro fornecido.",
+        "datatype": "string",
+        "required": true
+      }
+    ]
+  },
+  "@context": [
+    {
+      "cnmd": "https://example.org/cnmd/",
+      "DataStructureDefinition": "cnmd:DataStructureDefinition",
+      "version": "cnmd:version",
+      "dimensions": "cnmd:dimensions",
+      "measures": "cnmd:measures",
+      "observationAttributes": "cnmd:observationAttributes",
+      "datatype": "cnmd:datatype",
+      "codeList": {
+        "@id": "cnmd:codeList",
+        "@type": "@id"
+      },
+      "hierarchy": {
+        "@id": "cnmd:hierarchy",
+        "@container": "@list"
+      },
+      "aggregationMethod": "cnmd:aggregationMethod",
+      "numerator": "cnmd:numerator",
+      "denominator": "cnmd:denominator",
+      "required": "cnmd:required"
+    },
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld"
+  ]
+}

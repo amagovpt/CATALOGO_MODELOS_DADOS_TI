@@ -1,0 +1,84 @@
+{
+  "@context": [
+    "https://smartdatamodels.org/context.jsonld",
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.9.jsonld"
+  ],
+  "id": "urn:arte:KeyPerformanceIndicator:PonteExemplo:BridgePassages:2026-11",
+  "type": "KeyPerformanceIndicator",
+  "name": {
+    "type": "Property",
+    "value": "Passagens na Ponte Exemplo em novembro de 2026"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Contagens fictícias de bicicletas e peões por sentido na Ponte Exemplo, em Lisboa. As contagens incluem travessias repetidas."
+  },
+  "dataProvider": {
+    "type": "Property",
+    "value": "ARTE"
+  },
+  "address": {
+    "type": "Property",
+    "value": {
+      "streetAddress": "Ponte Exemplo",
+      "addressLocality": "Lisboa",
+      "addressRegion": "Grande Lisboa",
+      "addressSubRegion": "Grande Lisboa",
+      "district": "Lisboa",
+      "addressCountry": "Portugal"
+    }
+  },
+  "process": {
+    "type": "Property",
+    "value": "Contagem de passagens de bicicletas e peões"
+  },
+  "calculationFrequency": {
+    "type": "Property",
+    "value": "monthly"
+  },
+  "calculationMethod": {
+    "type": "Property",
+    "value": "automatic"
+  },
+  "calculationPeriod": {
+    "type": "Property",
+    "value": {
+      "from": "2026-11-01",
+      "to": "2026-11-30"
+    }
+  },
+  "calculationFormula": {
+    "type": "Property",
+    "value": "Contar cada passagem na linha central da ponte uma vez, agrupando por modo e sentido durante o mês civil, em hora local."
+  },
+  "kpiValue": {
+    "type": "Property",
+    "value": [
+      {
+        "mode": "bicycle",
+        "direction": "northbound",
+        "passageCount": 3240
+      },
+      {
+        "mode": "bicycle",
+        "direction": "southbound",
+        "passageCount": 3160
+      },
+      {
+        "mode": "pedestrian",
+        "direction": "northbound",
+        "passageCount": 8750
+      },
+      {
+        "mode": "pedestrian",
+        "direction": "southbound",
+        "passageCount": 8850
+      }
+    ],
+    "unitCode": "C62"
+  },
+  "refDataStructureDefinition": {
+    "type": "Relationship",
+    "object": "urn:arte:DataStructureDefinition:BridgePassages:1"
+  }
+}

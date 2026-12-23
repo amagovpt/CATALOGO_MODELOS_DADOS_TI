@@ -50,6 +50,7 @@ Na tabela abaixo são apresentadas as propriedades presentes no modelo de dados.
 | provider | String | Fornecedor do produto ou prestador do serviço avaliado pelo indicador, quando aplicável. | Modelo [Schema.org provider](https://schema.org/provider). |
 | seeAlso | URI ou Array de URI | Referências para recursos adicionais sobre o indicador. | Pode ser indicado um único URI ou uma lista com pelo menos um URI. |
 | source | String | Origem dos dados da entidade. | Recomenda-se o nome de domínio totalmente qualificado do fornecedor ou o URL do objeto de origem. |
+| refDataStructureDefinition | String | Descrição da estrutura de dados presente em `kpiValue`. | Referência URN a uma entidade do tipo `DataStructureDefinition`.  Modelo: [https://schema.org/Text](https://schema.org/Text). Quando o valor presente em `kpiValue` não é atómico, i.e. um objeto, tem de ser disponibilizada a descrição dos sues atributos, seguido a estrutura indicada no modelo [DataStructureDefinition](../Modelo de Transacções/README.md). |
 | updatedAt | DateTime | Data e hora da última atualização dos dados do indicador. | Pode diferir da data da última atualização do valor do indicador. |
 
 ## Propriedades obrigatórias
@@ -66,6 +67,9 @@ Os atributos obrigatórios são:
 - `calculationFrequency`
 - `calculationMethod`
 - `calculationPeriod`
+- `address`
+
+`refDataStructureDefinition` é obrigatório se `kpiValue` não for atómico, ou array de valores atómicos.
 
 ## Notas
 

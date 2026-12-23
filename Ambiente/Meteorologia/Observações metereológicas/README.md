@@ -62,7 +62,7 @@ Nas anotações é possível encontrar um exemplo deste modelo, e de outros rela
 | uVIndexMax           | Number     | Valor máximo medido do índice UV | Com base na medida do [Índice UV da OMS](http://www.who.int/uv/intersunprogramme/activities/uv_index/en/). Valores entre 1 e 11 são o intervalo válido para o índice. Modelo: [https://schema.org/Number](https://schema.org/Number)            |
 | visibility          | String     | Categorias de visibilidade   | Modelo: [https://schema.org/Text](https://schema.org/Text)  |
 | weatherType          | String     | Texto descritivo do tempo   | Modelo: [https://schema.org/Text](https://schema.org/Text)  |
-| windDirection        | Number     | Direção do vento | Normalmente expressa em graus (DD). Definido de acordo com [world Meteorological organization](https://library.wmo.int/records/item/58104-the-2022-gcos-implementation-plan-gcos-244).  Modelo: [https://schema.org/Number](https://schema.org/Number)            |
+| windDirection        | Number     | Direção do vento | Normalmente expressa em graus (DD). Definido de acordo com [world Meteorological organization](https://library.wmo.int/records/item/58104-the-2022-gcos-implementation-plan-gcos-244).  Modelo: [https://schema.org/Number](https://schema.org/Number). Este valor só é considerado quando `windSpeed`é cnsiderado válido. Em casos impossíveis de definir o valor 0.              |
 | windSpeed            | Number     | Velocidade do vento | Normalmente expressa em metros por segundo (MTS).  Modelo: [https://schema.org/Number](https://schema.org/Number)            |
 
 ## Propriedades obrigatórias
