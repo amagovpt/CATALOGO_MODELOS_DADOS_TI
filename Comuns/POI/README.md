@@ -147,9 +147,9 @@ Para garantir a qualidade dos dados e a sua correta categorização no contexto 
 | Cultura, Lazer e Desporto          | Lazer         | Casino          |
 | Cultura, Lazer e Desporto          | Lazer         | Jardim          |
 | Cultura, Lazer e Desporto          | Lazer         | Parque infantil |
-| Cultura, Lazer e Desporto          | Desporto      | Recintos, pátios, minicampos, minigolfe e espaços elementares destinados a iniciação aos jogos desportivos, aos jogos tradicionais e aos exercícios físicos|
-| Cultura, Lazer e Desporto          | Desporto      | Espaços e percursos permanentes, organizados e concebidos para evolução ao ar livre corridas ou exercícios de manutenção, incluindo o uso de patins ou bicicletas de recreio  |
-| Cultura, Lazer e Desporto          | Desporto      | Salas e recintos cobertos com área de prática de dimensões livres, para actividades de manutenção, lazer, jogos recreativos, jogos de mesa e jogos desportivos não  codificados         |
+| Cultura, Lazer e Desporto          | Desporto      | spaços de iniciação desportiva e jogos recreativos|
+| Cultura, Lazer e Desporto          | Desporto      | Espaços e percursos ao ar livre para atividade física |
+| Cultura, Lazer e Desporto          | Desporto      | Salas e recintos cobertos para atividades físicas e recreativas         |
 | Cultura, Lazer e Desporto          | Desporto      | Piscina ao ar livre    |
 | Cultura, Lazer e Desporto          | Desporto      | Tanque infantil ou chapinheiro        |
 | Cultura, Lazer e Desporto          | Desporto      | Piscina coberta  |
